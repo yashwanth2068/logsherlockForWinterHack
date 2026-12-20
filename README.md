@@ -1,6 +1,6 @@
 # LogSherlock
 
-**AI Incident Debugger for Docker & CI/CD** — compress noisy container and GitHub Actions logs in pure Python, then pinpoint the root cause, evidence lines, and an exact copy-pasteable patch command using **Groq (`llama-3.3-70b-versatile`)**.
+**AI Incident Debugger for Docker & CI/CD** — compress noisy container and GitHub Actions logs in pure Python, then pinpoint the root cause, evidence lines, and an exact copy-pasteable patch command using **Groq (`GPT-OSS 120B`)**.
 
 ## The Problem
 
